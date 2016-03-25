@@ -51,7 +51,7 @@ Header("Location: " . $link_redirect);
 exit();
 ```
 
-Cần thay hàm `nv_base64_encode` thành hàm `nv_redirect_encrypt`
+Theo đó phải thay hàm `nv_base64_encode` thành hàm `nv_redirect_encrypt`
 
 Sau khi cài đặt module:
 - Copy module nukeviet 3.4 đã giải nén vào thư mục tmp/module-convert (Cần tạo thư mục nếu chưa tồn tại). Nếu trên linux, bạn cần phân quyền ghi cho tất cả các tập tin trong thư mục này, bởi quá trình xử lý sẽ can thiệp đến nội dung tập tin.
