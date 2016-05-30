@@ -28,6 +28,8 @@ Chỗ gọi hàm $nv_Cache->db() bắt buộc phải truyền vào 3 tham số:(
 
 12. NukeViet 4 đã thay đổi code chế gọi class, sử dụng Composer để Autoload các class nên cần tìn và xóa tất cả các dòng có includes/core/
 
+13. Kiểm tra lại tất cả các đoạn phân trang, và sửa lại cho phù hợp do phân trang hiện tại đã thay đổi.
+
 Sau đó thay thế các đoan sau
 ```
 new download(   thành:     new NukeViet\Files\Download(
